@@ -1,10 +1,15 @@
 <!--SUBSTITUI PELO MEU NÚMERO NO GITHUB PARA EVITAR PEDIDOS INDESEJADOS AO CLIENTE   -->
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Master Lanches</title>
+    <meta name="description" content="Master Lanches: café da manhã, jantinha, sanduíches, hot dog, pastéis e bebidas. Veja o cardápio e faça seu pedido pelo WhatsApp.">
+    <meta property="og:title" content="Master Lanches">
+    <meta property="og:description" content="Master Lanches: café da manhã, jantinha, sanduíches, hot dog, pastéis e bebidas. Veja o cardápio e faça seu pedido pelo WhatsApp.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0b0b0b">
     <link rel="stylesheet" href="static/style.css">
     <link rel="icon" href="static/masterlanche.png" class="bg-white" type="image/x-icon">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
@@ -98,7 +103,7 @@
 
                         <p class="mb-1" ><strong> Preço:</strong> R$ 14.00</p>
                         <p class="adicional">ESPETINHO DE CARNE 130G, ARROZ, TROPEIRO, VINAGRETE, MANDIOCA, BATATA FRITA</p>
-                        <!-- <img class=" card-img-top"src="static/jantinha.jpg" alt=""> -->
+                        <!-- <img class=" card-img-top"src="static/jantinha.jpg" alt="" loading="lazy"> -->
                         <div class="d-flex align-items-center">
                             <button class="btn btn-secondary me-2" onclick="alterarQuantidade('JANTINHA', -1)">-</button>
                             <span id="quantidade-JANTINHA">0</span>
@@ -120,7 +125,7 @@
         <div class="row mt-3" id="sanduiches">
             <h1 class="text-center">Sanduíches</h1>
             <div class="col-12">
-                <img class="col-12 col-md-6 offset-md-3" src="static/sanduiches.png" alt="">
+                <img class="col-12 col-md-6 offset-md-3" src="static/sanduiches.png" alt="" loading="lazy">
             </div>
         </div>
         <div class="row mt-3" id="adicionais">
@@ -210,7 +215,7 @@
                         </div>
                         <button type="submit" class="btn btn-success" onclick="finalizarCompra()">
                             <img class="contact-icon me-2" src="static/logo-whatsapp.png" 
-                            alt="WhatsApp" width="25">
+                            alt="WhatsApp" width="25" loading="lazy">
                             Finalizar Compra</button>
                     </form>
             
@@ -230,7 +235,7 @@
                 <div class="col-md-4 text-center text-md-end d-flex justify-content-center justify-content-md-end align-items-center">
                    
 
-                    <img class="me-2" src="static/logo-whatsapp.png" alt="WhatsApp" width="25">
+                    <img class="me-2" src="static/logo-whatsapp.png" alt="WhatsApp" width="25" loading="lazy">
                     <span>(34)998320622</span>
                 </div>
             </div>
